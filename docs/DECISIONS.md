@@ -26,6 +26,17 @@ This file preserves the public, reviewable reasoning behind the website. It is n
 
 ---
 
+### CHG-2026-10-22-assistant-phone — Route the business line to the assistant
+
+- **Date:** 2026-10-22
+- **Goal:** Send visitor calls to the owner's assistant, Cherrie, instead of the previous business line (owner request).
+- **Change and rationale:** `site.phone` / `site.phoneDisplay` now hold `+12242426091` / `(224) 242-6091`, the number the business already publishes for Cherrie on Instagram. Every `tel:` link, phone mention and the `LocalBusiness` `telephone` read from these fields, so no page copy changed. The site does not name Cherrie.
+- **Affected:** `src/data/site.ts`; navigation, `/book/`, `/contact/`, `/training/`, `/couples-workshop/`, `/privacy/`, FAQ, JSON-LD; `docs/CONTENT_SOURCE_MAP.md`.
+- **Validation:** `SITE_URL=https://www.totaltissueandfitness.com BASE_PATH=/ PUBLIC_SITE_INDEXABLE=true npm run validate`; built output contains no remaining `386-2639` / `6303862639`.
+- **Unresolved:** The public Vagaro listing still shows (630) 386-2639; the owner should update it there if it should match.
+
+---
+
 ### CHG-2026-10-03-gallery-lightbox — Open gallery testimonials in a lightbox instead of a new tab
 
 - **Date:** 2026-10-03

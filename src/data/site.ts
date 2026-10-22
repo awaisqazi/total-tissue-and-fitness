@@ -6,8 +6,8 @@ export const site = {
   sisterName: 'Synaptyx Health & Performance',
   location: 'Oakbrook Terrace, Illinois',
   address: '17W755 Butterfield Road, Oakbrook Terrace, IL 60181',
-  phone: '+16303862639',
-  phoneDisplay: '(630) 386-2639',
+  phone: '+12242426091',
+  phoneDisplay: '(224) 242-6091',
   partnerUrl: 'https://www.synaptyxperformance.com/',
   description:
     'Synaptyx Manual Therapy, formerly Total Tissue & Fitness and a sister company of Synaptyx Health & Performance: personalized manual therapy, movement education, and contrast therapy in Oakbrook Terrace, Illinois.',
